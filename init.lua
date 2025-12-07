@@ -28,3 +28,5 @@ local function handleDesktopToggle()
 end
 
 hs.hotkey.bind({ "alt" }, "D", handleDesktopToggle)
+
+
